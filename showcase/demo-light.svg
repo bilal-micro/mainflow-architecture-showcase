@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+<title id="title">MainFlow — AI Engineering Control Plane</title>
+<desc id="desc">Animated architecture blueprint showing Orchestrator Studio, Planner Searcher MCP, Gitter MCP, SystemDestructor verification, and optional companions.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+<radialGradient id="glowIndigo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#4338ca" stop-opacity="0.16"/><stop offset="1" stop-color="#4338ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowCyan" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#0369a1" stop-opacity="0.14"/><stop offset="1" stop-color="#0369a1" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0 L0 0 0 20" fill="none" stroke="#cbd5e1" stroke-width="1" opacity="0.32"/></pattern>
+<marker id="m-indigo" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#4338ca"/></marker><marker id="m-cyan" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#0369a1"/></marker><marker id="m-emerald" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#047857"/></marker><marker id="m-amber" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="m-slate" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#475569"/></marker><marker id="m-rose" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L9,4.5 L0,9 z" fill="#be123c"/></marker>
+<style><![CDATA[
+.flow{stroke-dasharray:9 9;animation:dash 1.6s linear infinite;}
+.flow-slow{stroke-dasharray:6 10;animation:dash 2.5s linear infinite;}
+@keyframes dash{to{stroke-dashoffset:-36;}}
+.pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center;}
+@keyframes pulse{0%,100%{opacity:.35;}50%{opacity:1;}}
+.pulse2{animation:pulse 2.8s ease-in-out .6s infinite;transform-box:fill-box;transform-origin:center;}
+@media (prefers-reduced-motion: reduce){.flow,.flow-slow,.pulse,.pulse2{animation:none !important;}}
+text{font-kerning:normal;}
+]]></style>
+</defs>
+<rect x="0" y="0" width="1600" height="920" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1600" height="920" rx="0" fill="url(#grid)" stroke="none" stroke-width="1.5"/>
+<circle cx="270" cy="510" r="280" fill="url(#glowCyan)"/>
+<circle cx="1320" cy="360" r="330" fill="url(#glowIndigo)"/>
+<text x="56" y="58" font-size="34" fill="#0f172a" font-weight="800" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="-0.6">MainFlow — AI Engineering Control Plane</text>
+<text x="56" y="88" font-size="16" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">How I work: plan, search, edit, verify, and ship with four cooperating local-first systems.</text>
+<rect x="1384" y="36" width="166" height="30" rx="15.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/><text x="1467.0" y="54.675" font-size="10.5" fill="#475569" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="1.2">PUBLIC SHOWCASE</text>
+<circle cx="60" cy="110" r="5" fill="#4338ca"/>
+<text x="72" y="115" font-size="12.5" fill="#475569" font-weight="500" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Orchestration</text>
+<circle cx="196" cy="110" r="5" fill="#0369a1"/>
+<text x="208" y="115" font-size="12.5" fill="#475569" font-weight="500" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Code intelligence</text>
+<circle cx="350" cy="110" r="5" fill="#047857"/>
+<text x="362" y="115" font-size="12.5" fill="#475569" font-weight="500" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Git &amp; CI</text>
+<circle cx="462" cy="110" r="5" fill="#b45309"/>
+<text x="474" y="115" font-size="12.5" fill="#475569" font-weight="500" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Verification</text>
+<circle cx="596" cy="110" r="5" fill="#475569"/>
+<text x="608" y="115" font-size="12.5" fill="#475569" font-weight="500" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Optional / infra</text>
+<rect x="50" y="146" width="1500" height="66" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<circle cx="90" cy="179" r="18" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="90" y="184" font-size="12.5" fill="#4338ca" font-weight="800" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">DV</text>
+<text x="120" y="174" font-size="15" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Developer</text>
+<text x="120" y="192" font-size="12.5" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Local workstation</text>
+<line x1="326" y1="160" x2="326" y2="198" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="350" y="168" font-size="11" fill="#64748b" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="1.1">ACTIVE REPO</text>
+<text x="350" y="190" font-size="14" fill="#0f172a" font-weight="600" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Selected local repository</text>
+<text x="740" y="168" font-size="11" fill="#64748b" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="1.1">TURN ROLE</text>
+<rect x="740" y="174" width="92" height="30" rx="15" fill="#4f46e5" stroke="#4f46e5" stroke-width="1"/>
+<text x="786" y="194" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Plan</text>
+<rect x="840" y="174" width="92" height="30" rx="15" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="886" y="194" font-size="13.5" fill="#0f172a" font-weight="600" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Edit</text>
+<rect x="940" y="174" width="100" height="30" rx="15" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="990" y="194" font-size="13.5" fill="#0f172a" font-weight="600" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Review</text>
+<line x1="1218" y1="160" x2="1218" y2="198" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="1280" cy="179" r="14" fill="#047857" opacity="0.18" class="pulse"/>
+<circle cx="1280" cy="179" r="6.5" fill="#047857"/>
+<text x="1302" y="176" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Worker pool live</text>
+<text x="1302" y="194" font-size="12.5" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">3-worker SQLite IPC · broadcast ready</text>
+<line x1="790" y1="212" x2="790" y2="236" stroke="#4338ca" stroke-width="2" stroke-linecap="round" marker-end="url(#m-indigo)" class="flow"/>
+<text x="802" y="229" font-size="12" fill="#4338ca" font-weight="600" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">scoped turn</text>
+<rect x="50" y="252" width="440" height="364" rx="18" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+<rect x="74" y="270" width="252" height="24" rx="12.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/><text x="200.0" y="285.675" font-size="10.5" fill="#0369a1" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0.9">PILLAR 01 · CODE INTELLIGENCE</text>
+<rect x="406" y="270" width="60" height="24" rx="12.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><text x="436.0" y="286.375" font-size="12.5" fill="#0369a1" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" letter-spacing="0">:8001</text>
+<text x="74" y="320" font-size="21" fill="#0f172a" font-weight="800" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Planner · Searcher MCP</text>
+<text x="74" y="342" font-size="12.8" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Tree-sitter AST + semantic vector search for your codebase</text>
+<rect x="74" y="356" width="160" height="62" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="88" y="382" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Tree-sitter AST</text>
+<text x="88" y="401" font-size="12.4" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">8 languages · edges</text>
+<rect x="258" y="356" width="208" height="62" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="272" y="378" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Ollama embeddings</text>
+<text x="272" y="396" font-size="12.4" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">jina-v2-base-code</text>
+<text x="272" y="411" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">768-dim FP32 · L2-normalized</text>
+<line x1="234" y1="387" x2="258" y2="387" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-cyan)"/>
+<rect x="74" y="432" width="392" height="62" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="88" y="457" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">SQLite WAL store + MatrixLRUCache</text>
+<text x="88" y="478" font-size="12.2" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">versioned snapshots · bounded matrix cache · cosine vectors</text>
+<line x1="154" y1="418" x2="154" y2="432" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-cyan)"/>
+<line x1="362" y1="418" x2="362" y2="432" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-cyan)"/>
+<rect x="74" y="508" width="184" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="88" y="532" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Hybrid search</text>
+<text x="88" y="551" font-size="12.1" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">cosine + WRatio</text>
+<text x="88" y="567" font-size="12.1" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">callers, callees, imports</text>
+<rect x="282" y="508" width="184" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="296" y="532" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Manual-only gates</text>
+<text x="296" y="551" font-size="12.1" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">index · R2 push/pull</text>
+<text x="296" y="567" font-size="12.1" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">AI agents refused</text>
+<line x1="166" y1="494" x2="166" y2="508" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-cyan)"/>
+<line x1="374" y1="494" x2="374" y2="508" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-cyan)"/>
+<text x="74" y="600" font-size="12.2" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Search · symbols · call graph · incremental remap</text>
+<rect x="560" y="236" width="480" height="396" rx="18" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8"/>
+<rect x="584" y="254" width="222" height="24" rx="12.0" fill="#eef2ff" stroke="#4f46e5" stroke-width="1"/><text x="695.0" y="269.675" font-size="10.5" fill="#4338ca" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0.9">PILLAR 02 · ORCHESTRATION</text>
+<rect x="944" y="254" width="72" height="24" rx="12.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><text x="980.0" y="270.375" font-size="12.5" fill="#4338ca" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" letter-spacing="0">:8080</text>
+<text x="584" y="306" font-size="23" fill="#0f172a" font-weight="800" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Orchestrator Studio</text>
+<text x="584" y="328" font-size="13" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Local multi-provider control plane &amp; 3-worker hub</text>
+<rect x="584" y="344" width="136" height="64" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="602" cy="363" r="4" fill="#4338ca"/>
+<text x="612" y="367" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Plan</text>
+<text x="598" y="392" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">design &amp; clarify</text>
+<rect x="732" y="344" width="136" height="64" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="750" cy="363" r="4" fill="#4338ca"/>
+<text x="760" y="367" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Edit</text>
+<text x="746" y="392" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">scoped changes</text>
+<rect x="880" y="344" width="136" height="64" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<circle cx="898" cy="363" r="4" fill="#4338ca"/>
+<text x="908" y="367" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Review</text>
+<text x="894" y="392" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">audit &amp; guardrails</text>
+<rect x="584" y="424" width="432" height="60" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="598" y="444" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Provider adapters</text>
+<rect x="598" y="451" width="64" height="22" rx="11.0" fill="#eef2ff" stroke="#4f46e5" stroke-width="1"/><text x="630.0" y="466.025" font-size="11.5" fill="#4338ca" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">agy</text>
+<rect x="670" y="451" width="92" height="22" rx="11.0" fill="#eef2ff" stroke="#4f46e5" stroke-width="1"/><text x="716.0" y="466.025" font-size="11.5" fill="#4338ca" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">opencode</text>
+<rect x="770" y="451" width="78" height="22" rx="11.0" fill="#eef2ff" stroke="#4f46e5" stroke-width="1"/><text x="809.0" y="466.025" font-size="11.5" fill="#4338ca" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">cursor</text>
+<rect x="856" y="451" width="104" height="22" rx="11.0" fill="#eef2ff" stroke="#4f46e5" stroke-width="1"/><text x="908.0" y="466.025" font-size="11.5" fill="#4338ca" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">openrouter</text>
+<rect x="584" y="500" width="208" height="62" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="598" y="524" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Run manager</text>
+<text x="598" y="543" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">streams · role presets</text>
+<rect x="808" y="500" width="208" height="62" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="822" y="524" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">MCP permission gate</text>
+<text x="822" y="543" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">per-turn tool consent</text>
+<line x1="688" y1="484" x2="688" y2="500" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-indigo)"/>
+<line x1="808" y1="531" x2="792" y2="531" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-indigo)"/>
+<line x1="688" y1="562" x2="688" y2="574" stroke="#4338ca" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-indigo)"/>
+<rect x="584" y="574" width="432" height="46" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.2"/>
+<text x="598" y="593" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">3-worker SQLite IPC</text>
+<text x="598" y="609" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">leases · event broadcast · any worker can stream</text>
+<rect x="1110" y="252" width="440" height="364" rx="18" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+<rect x="1134" y="270" width="172" height="24" rx="12.0" fill="#d1fae5" stroke="#059669" stroke-width="1"/><text x="1220.0" y="285.675" font-size="10.5" fill="#047857" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0.9">PILLAR 03 · GIT &amp; CI</text>
+<rect x="1470" y="270" width="56" height="24" rx="12.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><text x="1498.0" y="286.375" font-size="12.5" fill="#047857" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" letter-spacing="0">:8002</text>
+<text x="1134" y="320" font-size="20.5" fill="#0f172a" font-weight="800" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Gitter · Git &amp; CI MCP</text>
+<text x="1134" y="342" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Stateless, read-only-by-default repo &amp; CI orchestration</text>
+<rect x="1134" y="356" width="188" height="68" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="1148" y="380" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Read-only · 10 tools</text>
+<text x="1148" y="398" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">status · diff · blame</text>
+<text x="1148" y="413" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">commit timeline · CI logs</text>
+<rect x="1338" y="356" width="188" height="68" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="1352" y="380" font-size="13.5" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Gated · 6 tools</text>
+<text x="1352" y="398" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">stage · commit/push</text>
+<text x="1352" y="413" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">workspace sync · rescue</text>
+<line x1="1322" y1="390" x2="1338" y2="390" stroke="#047857" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-emerald)"/>
+<rect x="1134" y="440" width="392" height="76" rx="12" fill="#f8fafc" stroke="#059669" stroke-width="1.2"/>
+<text x="1148" y="460" font-size="14" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">SafeGitRunner</text>
+<text x="1148" y="477" font-size="12.2" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">no shell · exec allowlist (git, gh)</text>
+<text x="1148" y="492" font-size="12.2" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">flag/NUL checks · path containment</text>
+<text x="1148" y="507" font-size="12.2" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">env scrubbed · per-command timeout</text>
+<line x1="1228" y1="424" x2="1228" y2="440" stroke="#047857" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-emerald)"/>
+<line x1="1432" y1="424" x2="1432" y2="440" stroke="#047857" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-emerald)"/>
+<rect x="1134" y="530" width="188" height="58" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="1148" y="551" font-size="13.2" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Atomic commit / push</text>
+<text x="1148" y="569" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">decision tree · publish</text>
+<rect x="1338" y="530" width="188" height="58" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="1352" y="551" font-size="13.2" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Workspace sync</text>
+<text x="1352" y="569" font-size="12" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">ff-only pull · WIP rescue</text>
+<line x1="1228" y1="516" x2="1228" y2="530" stroke="#047857" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-emerald)"/>
+<line x1="1432" y1="516" x2="1432" y2="530" stroke="#047857" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-emerald)"/>
+<text x="1134" y="604" font-size="12.1" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Read-only by default · mutations require explicit opt-in</text>
+<line x1="490" y1="442" x2="560" y2="442" stroke="#0369a1" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m-cyan)" class="flow"/>
+<text x="525" y="431" font-size="12" fill="#0369a1" font-weight="600" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">query</text>
+<line x1="1040" y1="442" x2="1110" y2="442" stroke="#047857" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m-emerald)" class="flow"/>
+<text x="1075" y="431" font-size="12" fill="#047857" font-weight="600" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">git / CI</text>
+<line x1="270" y1="616" x2="270" y2="654" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-cyan)" stroke-dasharray="7 7" class="flow-slow"/>
+<text x="282" y="640" font-size="12" fill="#0369a1" font-weight="500" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">probe</text>
+<line x1="1330" y1="616" x2="1330" y2="654" stroke="#047857" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-emerald)" stroke-dasharray="7 7" class="flow-slow"/>
+<text x="1318" y="640" font-size="12" fill="#047857" font-weight="500" text-anchor="end" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">probe</text>
+<line x1="790" y1="632" x2="790" y2="654" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" marker-end="url(#m-amber)" class="flow"/>
+<text x="802" y="647" font-size="12" fill="#b45309" font-weight="600" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">RunPlan</text>
+<rect x="50" y="654" width="1500" height="188" rx="18" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<rect x="74" y="672" width="190" height="24" rx="12.0" fill="#fef3c7" stroke="#d97706" stroke-width="1"/><text x="169.0" y="687.675" font-size="10.5" fill="#b45309" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0.9">PILLAR 04 · VERIFICATION</text>
+<rect x="1170" y="670" width="104" height="26" rx="13.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><text x="1222.0" y="687.2" font-size="12" fill="#b45309" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" letter-spacing="0">:8766 Hub</text>
+<rect x="1284" y="670" width="136" height="26" rx="13.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><text x="1352.0" y="687.2" font-size="12" fill="#b45309" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" letter-spacing="0">:3000 Cockpit</text>
+<rect x="1430" y="670" width="96" height="26" rx="13.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/><text x="1478.0" y="687.2" font-size="12" fill="#b45309" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" letter-spacing="0">Go engine</text>
+<text x="74" y="722" font-size="20" fill="#0f172a" font-weight="800" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">SystemDestructor — white-box verification platform</text>
+<text x="74" y="742" font-size="12.7" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">LLM agents plan; the deterministic Go engine runs traffic — zero AI in the request loop</text>
+<rect x="74" y="756" width="240" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="88" y="780" font-size="13.3" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Planner agents AG1–3</text>
+<text x="88" y="798" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">compile structured RunPlan JSON</text>
+<text x="88" y="813" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">human approval gate</text>
+<line x1="314" y1="792" x2="334" y2="792" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-amber)" class="flow-slow"/>
+<rect x="334" y="756" width="250" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="348" y="780" font-size="13.3" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Guardrails</text>
+<text x="348" y="798" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">DNS-pinned IP allowlist</text>
+<text x="348" y="813" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">protected IDs · redirect lock</text>
+<line x1="584" y1="792" x2="604" y2="792" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-amber)" class="flow-slow"/>
+<rect x="604" y="756" width="330" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="618" y="780" font-size="13.3" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Go deterministic runners</text>
+<text x="618" y="798" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">http_load · barrier_race · ws_resilience</text>
+<text x="618" y="813" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">rbac_matrix · cooldown_ramp</text>
+<line x1="934" y1="792" x2="954" y2="792" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-amber)" class="flow-slow"/>
+<rect x="954" y="756" width="290" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="968" y="780" font-size="13.3" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Telemetry &amp; proof</text>
+<text x="968" y="798" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">HDR histograms · pre-flight fingerprint</text>
+<text x="968" y="813" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">teardown audit · diff reports</text>
+<line x1="1244" y1="792" x2="1264" y2="792" stroke="#b45309" stroke-width="1.8" stroke-linecap="round" marker-end="url(#m-amber)" class="flow-slow"/>
+<rect x="1264" y="756" width="262" height="72" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="1278" y="780" font-size="13.3" fill="#0f172a" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Live 4-channel WS hub</text>
+<text x="1278" y="798" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">workers.telemetry · agents.live</text>
+<text x="1278" y="813" font-size="12.3" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">paths.execution · feed.global</text>
+<rect x="50" y="860" width="1500" height="42" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="7 7"/>
+<text x="74" y="886" font-size="10.8" fill="#64748b" font-weight="700" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="1.1">OPTIONAL COMPANIONS</text>
+<rect x="238" y="869" width="180" height="24" rx="12.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/><text x="328.0" y="885.2" font-size="12" fill="#475569" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">ssh_controller :8003</text>
+<rect x="430" y="869" width="270" height="24" rx="12.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/><text x="565.0" y="885.2" font-size="12" fill="#475569" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">Cloudflare R2 versioned sync</text>
+<rect x="712" y="869" width="200" height="24" rx="12.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/><text x="812.0" y="885.2" font-size="12" fill="#475569" font-weight="700" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" letter-spacing="0">Scoped Notion sync</text>
+<text x="940" y="886" font-size="12.4" fill="#475569" font-weight="400" text-anchor="start" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Opt-in only · disabled unless explicitly configured</text>
+</svg>

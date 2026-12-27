@@ -1,0 +1,96 @@
+{
+  "repository": "mainflow-architecture-showcase",
+  "title": "MainFlow — AI Engineering Control Plane & Verification Architecture",
+  "tagline": "Plan, search, edit, verify, and ship with four cooperating local-first systems.",
+  "description": "Architecture showcase of MainFlow: multi-provider AI orchestration, semantic code search, safe Git/CI MCP, and deterministic verification.",
+  "topics": [
+    "ai-orchestration",
+    "architecture",
+    "model-context-protocol",
+    "mcp",
+    "code-search",
+    "tree-sitter",
+    "git-automation",
+    "load-testing",
+    "distributed-systems",
+    "technical-documentation"
+  ],
+  "highlights": [
+    "Orchestrator Studio: local multi-provider Plan/Edit/Review turns, MCP permission gate, and 3-worker SQLite IPC broadcast.",
+    "Planner / Searcher MCP: Tree-sitter AST for 8 languages, Ollama + jina-embeddings-v2-base-code 768-dim FP32 semantic search, and manual-only index/R2 gates.",
+    "Gitter MCP: stateless read-only-by-default Git/CI server with 10 inspection tools, 6 gated mutations, no-shell SafeGitRunner, atomic commit/push, and WIP rescue.",
+    "SystemDestructor: Python control plane plus deterministic Go data plane, 5 workload runners, DNS-pinned allowlists, HDR telemetry, and teardown audit.",
+    "Optional companions: ssh_controller (:8003), Cloudflare R2 versioned zstd snapshots, and scoped Notion sync."
+  ],
+  "stack": [
+    "Python 3.12",
+    "FastAPI",
+    "SQLite WAL",
+    "Tree-sitter",
+    "Ollama",
+    "Go",
+    "Next.js",
+    "TypeScript",
+    "Cloudflare R2",
+    "WebSocket",
+    "GitHub Actions / gh CLI",
+    "Docker"
+  ],
+  "diagrams": [
+    {
+      "path": "showcase/demo-dark.svg",
+      "title": "MainFlow master blueprint (dark)",
+      "purpose": "Full animated architecture poster for the four-pillar workflow."
+    },
+    {
+      "path": "showcase/demo-light.svg",
+      "title": "MainFlow master blueprint (light)",
+      "purpose": "Light-mode companion for the master architecture poster."
+    },
+    {
+      "path": "showcase/diagrams/01_orchestrator_control_plane.svg",
+      "title": "Orchestrator Studio control plane",
+      "purpose": "Turn flow, role presets, 3-worker IPC, R2 sync, and optional Notion sync."
+    },
+    {
+      "path": "showcase/diagrams/02_systemdestructor_engine.svg",
+      "title": "SystemDestructor control/data plane",
+      "purpose": "Planner-to-RunPlan pipeline, Go guardrails and runners, telemetry, monitoring, and teardown."
+    },
+    {
+      "path": "showcase/diagrams/03_end_to_end_sdlc_loop.svg",
+      "title": "End-to-end SDLC loop",
+      "purpose": "Seven-stage engineering loop from problem intake to verified release."
+    }
+  ],
+  "documentation": {
+    "overview": "docs/01_overview/how-i-work.md",
+    "boundaries": "docs/01_overview/system-boundaries.md",
+    "pillars": [
+      "docs/02_pillars/orchestrator-studio.md",
+      "docs/02_pillars/planner-code-intelligence.md",
+      "docs/02_pillars/gitter-git-ci-mcp.md",
+      "docs/02_pillars/systemdestructor-verification.md"
+    ],
+    "flows": [
+      "docs/03_flows/end-to-end-lifecycle.md",
+      "docs/03_flows/security-and-guardrails.md",
+      "docs/03_flows/data-and-state-topology.md"
+    ],
+    "contracts": "docs/04_contracts/sanitized-interfaces.md",
+    "adrs": [
+      "docs/05_adrs/ADR-001-control-vs-data-plane.md",
+      "docs/05_adrs/ADR-002-manual-only-mcp-gates.md",
+      "docs/05_adrs/ADR-003-read-only-default-git.md",
+      "docs/05_adrs/ADR-004-sqlite-wal-ipc-and-r2.md",
+      "docs/05_adrs/ADR-005-dual-mode-local-remote.md"
+    ]
+  },
+  "link_back": {
+    "profile": "bilal-micro",
+    "profile_url": "https://github.com/bilal-micro",
+    "portfolio_url": "https://belal-hassan.com",
+    "one_liner": "Featured architecture showcase linked from the bilal-micro engineering profile: MainFlow — how I orchestrate AI coding across four verified systems."
+  },
+  "license_note": "Architecture documentation and diagrams are shared for portfolio and reference. Proprietary source code is hosted privately."
+}
